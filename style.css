@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+    user-select: none;
+    
+    
+}
+
+
+body{
+    background:white;
+}
+
+/* Menu Container */
+.menu-container{
+   
+    padding: 20px;
+    margin: 0 auto;
+    max-width:950px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.336);
+      
+        
+
+}
+
+.menu-container h1{
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color:black;
+    text-align: center;
+}
+
+.menu-container h1 span{
+    color:#ff7800;
+
+}
+
+h1::after{
+    content: '';
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color:black;
+    margin-top: 20px;
+    
+}
+
+
+h1::before{
+    content: '';
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color:black;
+    margin-bottom: 20px;
+    
+}
+
+.menu-section{
+    display: flex;
+    align-items:center;
+     justify-content: space-between;
+     padding:0 20px;
+     flex-wrap: wrap;
+}
+.menu-item{
+    width: 45%;
+    height: 200px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    transition:0.3s;
+
+
+    
+
+}
+.menu-item img{
+    width: 38%;
+    height: 155px;
+    border-radius:100% ;
+    object-fit:cover ;
+    /* border: 2px dashed  red;  */
+    transition:0.4s;
+
+}
+.menu-item:hover img{
+transform:rotate(10deg) scale(1.1);
+}
+.menu-item h3{
+    font-size: 20px;
+    margin: 10px 0 5px;
+    color:orange;
+    cursor: pointer;
+
+}
+.menu-item  span{
+    color:rgb(68, 93, 235);
+    font-weight: 600;
+    
+
+}
+.menu-item  p{
+    font-weight: 545;
+    color:rgb(8, 67, 8);
+}
+
+
+/* Responsive */
+
+@media only screen and (max-width: 640px){
+   h1{
+    font-size: 3rem; 
+    margin-left: 13rem;
+
+}
+.menu-item{
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+.menu-item img{
+    width: 50%;
+    height: auto;
+    /* margin-bottom: 15px;     */
+}
+.dessert-beverage{
+    flex-direction: column;
+
+
+}
+.dessert-beverage div{
+    width: 100%;
+
+}
+}
+
+
+
+/* DESSERT & BEVERAGE */
+
+.dessert-beverage{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+margin-top:60px;
+}
+
+/* card */
+
+.beverage,.dessert{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.2);
+transition:.4s;
+}
+
+.beverage:hover,
+.dessert:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* title */
+
+.dessert-beverage h4{
+font-size:24px;
+margin-bottom:15px;
+border-left:5px solid #ffd000;
+padding-left:10px;
+color:orange;
+}
+
+/* list */
+
+.dessert-beverage ul{
+list-style:none;
+}
+
+/* item */
+
+.dessert-beverage li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px;
+border-bottom:1px solid rgba(255,255,255,0.15);
+color:white;
+transition:.3s;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* item info */
+
+.item-info{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+/* circle image */
+
+.item-info img{
+width:38px;
+height:38px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid #ffd000;
+transition:.4s;
+}
+
+/* hover animation */
+
+.dessert-beverage li:hover{
+background:rgba(255,255,255,0.15);
+transform:translateX(8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.dessert-beverage li:hover img{
+transform:rotate(20deg) scale(1.2);
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* price */
+
+.dessert-beverage li span:last-child{
+  color:rgb(57, 58, 57);
+
+font-weight:600;
+transition:.3s;
+}
+
+.dessert-beverage li:hover span:last-child{
+transform:scale(1.2);
+color:rgb(9, 51, 9);
+}
+
+/* responsive */
+
+@media(max-width:700px){
+
+.dessert-beverage{
+grid-template-columns:1fr;
+}
+
+}
+
+@media (min-width:330px) and (max-width:640px)  {
+      .menu-container h1{
+        font-size: 2rem;
+       
+        
+      }
+      h1::after{
+        display: none;
+      }
+      h1::before{
+        display: none;
+      }
+      .menu-container #our{
+        margin-right: 11.4rem;
+      }
+      .menu-item img{
+        width: 100px;
+      }
+}
